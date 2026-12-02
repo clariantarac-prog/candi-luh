@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CANDI-LUH! | Homepage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <section class="logo">
+            <img src="images/logo.jpg" alt="CANDI-LUH! Logo">
+            <h2>CANDI-LUH!</h2>
+        </section>
+
+        <nav>
+            <a href="index.html" class="active">HOME</a>
+            <a href="scent-guide.html">SCENT GUIDE</a>
+            <a href="our-story.html">OUR STORY</a>
+            <a href="reviews.html">REVIEWS</a>
+            <a href="shop.html" class="shop">SHOP NOW</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="banner">
+            <img src="images/main banner.jpeg"
+            alt="CANDI-LUH! Dessert Inspired Candles">
+
+            <section class="banner-text">
+                <h1>Sweeten Every Corner,<br>
+                One Flame at a Time.</h1>
+            </section>
+        </section>
+
+        <section class="introduction">
+
+            <img src="images/candle display.jpeg"
+            alt="CANDI-LUH! Candle Collection">
+
+            <p>
+                Hand-poured soy wax candles crafted
+                to look and smell just like your favorite
+                café treats and patisserie desserts.
+                Zero calories, pure comfort.
+            </p>
+
+        </section>
+
+        <section class="buttons">
+
+            <a href="scent-guide.html" class="button">
+                EXPLORE SCENTS
+            </a>
+
+            <a href="our-story.html" class="button">
+                ABOUT US
+            </a>
+
+        </section>
+
+        <section class="features">
+
+            <section class="feature-box">
+                <h3>HAND-POURED</h3>
+                <p>
+                    Carefully hand-poured soy wax
+                    candles made with love and care.
+                </p>
+            </section>
+
+            <section class="feature-box">
+                <h3>DESSERT-INSPIRED</h3>
+                <p>
+                    Beautiful candle creations inspired
+                    by your favorite café treats.
+                </p>
+            </section>
+
+            <section class="feature-box">
+                <h3>CUSTOMER REVIEWS</h3>
+                <p>
+                    Discover customer experiences
+                    and ratings of our products.
+                </p>
+            </section>
+
+        </section>
+
+        <section class="best-sellers">
+
+            <h2>OUR BEST-SELLING ITEMS</h2>
+
+            <img src="images/best seller.jpeg"
+            alt="CANDI-LUH! Best-Selling Candles">
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 CANDI-LUH! All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
